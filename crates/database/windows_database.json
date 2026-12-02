@@ -1461,6 +1461,33 @@
     ]
   },
   {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "logs"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
+    "class": "Messanger",
+    "category": "Cache",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "cache"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\sunbird",
+    "class": "Messanger",
+    "category": "Cache",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "cache"
+    ]
+  },
+  {
     "path": "{drive}Program Files\\DNSCrypt",
     "class": "Security",
     "category": "Documentation",
@@ -7728,33 +7755,6 @@
     "program": "ССleaner",
     "directories_to_remove": [
       "LOGS"
-    ]
-  },
-  {
-    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
-    "class": "Messanger",
-    "category": "Logs",
-    "program": "Discord Phoenix",
-    "directories_to_remove": [
-      "logs"
-    ]
-  },
-  {
-    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
-    "class": "Messanger",
-    "category": "Cache",
-    "program": "Discord Phoenix",
-    "directories_to_remove": [
-      "cache"
-    ]
-  },
-  {
-    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\sunbird",
-    "class": "Messanger",
-    "category": "Cache",
-    "program": "Discord Phoenix",
-    "directories_to_remove": [
-      "cache"
     ]
   }
 ]
