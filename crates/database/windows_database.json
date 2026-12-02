@@ -7731,7 +7731,7 @@
     ]
   },
   {
-    "path": "{drive}Users\\*\AppData\\Local\\DiscordPhoenix",
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
     "class": "Messanger",
     "category": "Logs",
     "program": "Discord Phoenix",
