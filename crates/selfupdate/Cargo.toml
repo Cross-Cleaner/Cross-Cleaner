@@ -17,7 +17,7 @@ self-replace = "1.5.0"
 
 [target.'cfg(windows)'.dependencies]
 # ShellExecuteW for the UAC prompt when a release build relaunches itself.
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
 	"Win32_Foundation",
 	"Win32_UI_Shell",
 	"Win32_UI_WindowsAndMessaging",

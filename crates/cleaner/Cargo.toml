@@ -17,7 +17,7 @@ tempfile = "3.27"
 # can be removed means opening it with DELETE access, which cap-std cannot
 # express. Off every other platform, where the probe reads permission bits.
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Storage_FileSystem",
