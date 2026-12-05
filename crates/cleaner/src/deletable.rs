@@ -95,7 +95,7 @@ fn probe(path: &Path) -> Deletable {
         CreateFileW, FILE_FLAG_BACKUP_SEMANTICS, FILE_SHARE_DELETE, FILE_SHARE_READ,
         FILE_SHARE_WRITE, OPEN_EXISTING,
     };
-    use windows::core::{HRESULT, PCWSTR};
+    use windows::core::{PCWSTR, WIN32_ERROR};
 
     /// `DELETE` from `winnt.h`, spelled out so the intent is visible at the
     /// call site rather than hidden behind an import. `windows` exposes it as
@@ -137,16 +137,16 @@ fn probe(path: &Path) -> Deletable {
     let handle = match handle {
         Ok(handle) => handle,
         Err(error) => {
-            // A `GetLastError` code arrives wrapped in an HRESULT, so the two
-            // failures have to be compared as wrapped codes. Comparing
-            // `error.code().0` against the bare Win32 value would match nothing
-            // and every failure would come back "could not be checked".
-            return if error.code() == HRESULT::from_win32(ERROR_SHARING_VIOLATION) {
-                Deletable::Locked
-            } else if error.code() == HRESULT::from_win32(ERROR_ACCESS_DENIED) {
-                Deletable::Denied
-            } else {
-                Deletable::Unknown
+            // The failure arrives as an `Error` whose `HRESULT` wraps the
+            // `GetLastError` code, so it has to be compared as a Win32 code:
+            // `WIN32_ERROR::from_error` unwraps the `FACILITY_WIN32` HRESULT
+            // back to the bare value, and comparing `error.code().0` against
+            // the bare Win32 value would match nothing and every failure
+            // would come back "could not be checked".
+            return match WIN32_ERROR::from_error(&error) {
+                Some(WIN32_ERROR(ERROR_SHARING_VIOLATION)) => Deletable::Locked,
+                Some(WIN32_ERROR(ERROR_ACCESS_DENIED)) => Deletable::Denied,
+                _ => Deletable::Unknown,
             };
         }
     };

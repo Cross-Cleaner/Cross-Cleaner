@@ -42,7 +42,7 @@ eframe = { version = "0.37", default-features = false, features = [
 winreg = "0.56.0"
 raw-window-handle = "0.6"
 # ShellExecuteW for the UAC prompt on restart (see `src/updater.rs`).
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101", features = [
 	"Win32_Foundation",
 	"Win32_UI_Shell",
 	"Win32_UI_WindowsAndMessaging",
