@@ -17,7 +17,7 @@ gui = { path = "../gui" }
 appcore = { path = "../appcore" }
 database = { path = "../database" }
 cleaner = { path = "../cleaner" }
-egui = "0.37"
+egui = "0.38"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
 futures = "0.3"
 notify-rust = "4"
