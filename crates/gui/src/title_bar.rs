@@ -23,7 +23,7 @@ const TITLE_BAR_BUTTONS_WIDTH: f32 = 162.0;
 pub fn paint_window_border(ctx: &egui::Context, id: &str, color: egui::Color32) {
     let painter = ctx.layer_painter(egui::LayerId::new(
         egui::Order::Foreground,
-        egui::Id::new(id),
+        egui::Id::unique(id),
     ));
     let r = ctx.viewport_rect();
     let t = 2.0;
@@ -153,7 +153,7 @@ pub fn title_bar(
                             }
                             let icon = egui::Image::from_texture(egui::load::SizedTexture::new(
                                 tex.id(),
-                                tex.size_vec2(),
+                                tex.resolution_vec2(),
                             ))
                             .fit_to_exact_size(egui::vec2(16.0, 16.0))
                             .tint(ui.visuals().text_color());
@@ -171,7 +171,7 @@ pub fn title_bar(
                     if let Some(tex) = icon_texture {
                         let icon = egui::Image::from_texture(egui::load::SizedTexture::new(
                             tex.id(),
-                            tex.size_vec2(),
+                            tex.resolution_vec2(),
                         ))
                         .fit_to_exact_size(egui::vec2(16.0, 16.0));
                         ui.add_sized(egui::vec2(16.0, 16.0), icon);
@@ -210,7 +210,7 @@ pub fn title_bar(
     );
     let drag_response = ui.interact(
         drag_rect,
-        ui.id().with("title_bar_drag"),
+        ui.scope_id().with("title_bar_drag"),
         egui::Sense::click_and_drag(),
     );
     if drag_response.drag_started() {

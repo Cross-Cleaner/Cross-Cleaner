@@ -172,7 +172,8 @@ impl MyApp {
         // Stored as well so the notification can retry the install and link to
         // the release page if the update fails.
         self.update_release = Some(release.clone());
-        self.notifications.close(egui::Id::new(UPDATE_PROGRESS_ID));
+        self.notifications
+            .close(egui::Id::unique(UPDATE_PROGRESS_ID));
         self.notifications
             .push(UpdateProgressNotification::new(self.updater_state.clone()));
         // Show the download starting immediately, so the notification is never
@@ -300,7 +301,7 @@ impl MyApp {
             .expect("changelog open flag exists");
         let icon = self.icon_texture.clone();
         ctx.show_viewport_deferred(
-            egui::ViewportId(egui::Id::new("changelog_viewport")),
+            egui::ViewportId(egui::Id::unique("changelog_viewport")),
             egui::ViewportBuilder::default()
                 .with_title("Cross Cleaner - What's New")
                 .with_inner_size([560.0, 640.0])

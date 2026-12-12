@@ -17,7 +17,7 @@ gui = { path = "../gui" }
 appcore = { path = "../appcore" }
 database = { path = "../database" }
 cleaner = { path = "../cleaner" }
-egui = "0.37"
+egui = "0.38"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
 futures = "0.3"
 notify-rust = "4"
@@ -34,7 +34,7 @@ winit = { version = "0.30.13", default-features = false, features = ["rwh_06"] }
 selfupdate = { path = "../selfupdate", optional = true }
 
 [target.'cfg(windows)'.dependencies]
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "wgpu",
     "glow",
     "default_fonts",
@@ -49,7 +49,7 @@ windows = { version = "0.101", features = [
 ] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "glow",
     "default_fonts",
     "x11",
@@ -57,7 +57,7 @@ eframe = { version = "0.37", default-features = false, features = [
 ] }
 
 [target.'cfg(target_os = "macos")'.dependencies]
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "wgpu",
     "glow",
     "default_fonts",

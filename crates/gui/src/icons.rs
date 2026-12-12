@@ -53,14 +53,12 @@ pub fn load_icon_color_image() -> egui::ColorImage {
         RgbaImage::from_raw(w, h, rgba).expect("rgba size")
     };
     let (w, h) = (img.width() as usize, img.height() as usize);
-    egui::ColorImage {
-        size: [w, h],
-        source_size: egui::Vec2::new(w as f32, h as f32),
-        pixels: img
-            .pixels()
+    egui::ColorImage::new(
+        [w, h],
+        img.pixels()
             .map(|p| egui::Color32::from_rgba_unmultiplied(p[0], p[1], p[2], p[3]))
             .collect(),
-    }
+    )
 }
 
 #[allow(dead_code)]
@@ -112,9 +110,5 @@ pub fn load_asset_image(data: &[u8]) -> egui::ColorImage {
             pixels.push(egui::Color32::from_rgba_unmultiplied(255, 255, 255, a));
         }
     }
-    egui::ColorImage {
-        size: [w, h],
-        source_size: egui::Vec2::new(w as f32, h as f32),
-        pixels,
-    }
+    egui::ColorImage::new([w, h], pixels)
 }

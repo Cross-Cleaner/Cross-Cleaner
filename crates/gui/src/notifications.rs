@@ -123,7 +123,7 @@ impl NotificationManager {
             let remaining = NOTIFICATION_LIFETIME.as_secs_f32() - elapsed;
             elapsed < NOTIFICATION_FADE_SECS || remaining < NOTIFICATION_FADE_SECS
         });
-        egui::Area::new(egui::Id::new("notification_stack"))
+        egui::Area::new(egui::Id::unique("notification_stack"))
             .order(egui::Order::Foreground)
             .anchor(
                 egui::Align2::RIGHT_TOP,
@@ -254,7 +254,7 @@ impl UpdateProgressNotification {
 
 impl Notification for UpdateProgressNotification {
     fn id(&self) -> egui::Id {
-        egui::Id::new(UPDATE_PROGRESS_ID)
+        egui::Id::unique(UPDATE_PROGRESS_ID)
     }
 
     fn sticky(&self) -> bool {

@@ -213,7 +213,7 @@ impl MyApp {
         };
         let menu_image = egui::Image::from_texture(egui::load::SizedTexture::new(
             menu_tex.id(),
-            menu_tex.size_vec2(),
+            menu_tex.resolution_vec2(),
         ))
         .fit_to_exact_size(egui::vec2(16.0, 16.0))
         .uv(if mirrored {
