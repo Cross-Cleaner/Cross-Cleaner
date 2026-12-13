@@ -219,7 +219,13 @@ Or install it into your profile:
 nix profile install github:Cross-Cleaner/Cross-Cleaner
 ```
 
-### Option 4: Build from Source
+### Option 4: WinGet / Windows 10+
+```bash
+winget install -e --id Cross_Cleaner.Cross_Cleaner_TUI
+winget install -e --id Cross_Cleaner.Cross_Cleaner_GUI
+```
+
+### Option 5: Build from Source
 
 1. Make sure you have [Rust](https://www.rust-lang.org/) installed (version 1.70 or higher):
 ```bash
