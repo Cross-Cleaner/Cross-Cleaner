@@ -1,9 +1,9 @@
 # Windows Clearing Programs Catalog v2.0.4.7.1
 **Total categories in database:** 12
 
-**Total programs in database:** 293
+**Total programs in database:** 294
 
-**Total pathes in database:** 626
+**Total pathes in database:** 628
 
 ## AI
 
@@ -296,19 +296,20 @@
 | № | Program | Categories |
 | --- | --- | --- |
 | 1 | [Discord](https://discord.com) | Cache, Crashes, Logs |
-| 2 | [Element](https://element.io) | Documentation, Logs |
-| 3 | [Fluxer](http://fluxer.app) | Documentation |
-| 4 | [Guilded](https://www.guilded.gg) | Logs |
-| 5 | [Jitsi](https://desktop.jitsi.org) | Documentation |
-| 6 | [Litecord](https://github.com/Ak4ai/Litecord) | Cache, Logs |
-| 7 | [MAX](https://max.ru) | Cache |
-| 8 | [Quill](https://github.com/shinycake/quill) | Cache, Documentation, Logs |
-| 9 | [Serein](https://github.com/ViceVerse-cz/Serein) | Documentation |
-| 10 | [Signal](https://signal.org) | Cache, Logs |
-| 11 | [Telegram](https://desktop.telegram.org) | Accounts, Cache, Logs |
-| 12 | [Thunderbird](https://www.thunderbird.net) | Crashes |
-| 13 | [Vesktop](https://vesktop.dev) | Documentation |
-| 14 | [qTox](https://qtox.github.io) | Logs |
+| 2 | Discord Phoenix | Cache, Logs |
+| 3 | [Element](https://element.io) | Documentation, Logs |
+| 4 | [Fluxer](http://fluxer.app) | Documentation |
+| 5 | [Guilded](https://www.guilded.gg) | Logs |
+| 6 | [Jitsi](https://desktop.jitsi.org) | Documentation |
+| 7 | [Litecord](https://github.com/Ak4ai/Litecord) | Cache, Logs |
+| 8 | [MAX](https://max.ru) | Cache |
+| 9 | [Quill](https://github.com/shinycake/quill) | Cache, Documentation, Logs |
+| 10 | [Serein](https://github.com/ViceVerse-cz/Serein) | Documentation |
+| 11 | [Signal](https://signal.org) | Cache, Logs |
+| 12 | [Telegram](https://desktop.telegram.org) | Accounts, Cache, Logs |
+| 13 | [Thunderbird](https://www.thunderbird.net) | Crashes |
+| 14 | [Vesktop](https://vesktop.dev) | Documentation |
+| 15 | [qTox](https://qtox.github.io) | Logs |
 
 
 ## Minecraft Launcher
