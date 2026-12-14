@@ -1091,6 +1091,42 @@
     ]
   },
   {
+    "path": "{drive}Games\\CS 1.6 GoldClient",
+    "class": "Game",
+    "category": "Logs",
+    "program": "Counter-Strike 1.6",
+    "files_to_remove": [
+      "qconsole.log",
+      "debug.log"
+    ]
+  },
+  {
+    "path": "{drive}Games\\CS 1.6 GoldClient\\*.mdmp",
+    "class": "Game",
+    "category": "Crashes",
+    "program": "Counter-Strike 1.6",
+    "remove_files": true
+  },
+  {
+    "path": "{drive}Games\\Counter-Strike 1.6",
+    "class": "Game",
+    "category": "Logs",
+    "program": "Counter-Strike 1.6",
+    "files_to_remove": [
+      "debug.log",
+      "launcher.log",
+      "nitro_api.log",
+      "readme.txt"
+    ]
+  },
+  {
+    "path": "{drive}Games\\Counter-Strike 1.6\\*.url",
+    "class": "Game",
+    "category": "Documentation",
+    "program": "Counter-Strike 1.6",
+    "remove_files": true
+  },
+  {
     "path": "{steam}\\userdata\\*\\730\\local\\cfg\\*",
     "class": "Game",
     "category": "Game",
@@ -5515,6 +5551,36 @@
     ]
   },
   {
+    "path": "{drive}GOG Games\\Project Zomboid",
+    "class": "Game",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Project Zomboid",
+    "directories_to_remove": [
+      "license"
+    ],
+    "files_to_remove": [
+      "EULA.txt",
+      "terms and conditions.txt"
+    ]
+  },
+  {
+    "path": "{drive}GOG Games\\Project Zomboid\\jre64",
+    "class": "Game",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Project Zomboid",
+    "directories_to_remove": [
+      "legal"
+    ],
+    "files_to_remove": [
+      "DISCLAIMER",
+      "readme.txt",
+      "release",
+      "Welcome.html"
+    ]
+  },
+  {
     "path": "{drive}Program Files\\PuTTY",
     "class": "SSH",
     "category": "Documentation",
@@ -7867,71 +7933,5 @@
     "directories_to_remove": [
       "LOGS"
     ]
-  },
-  {
-    "path": "{drive}GOG Games\\Project Zomboid",
-    "class": "Game",
-    "category": "Documentation",
-    "sub_category": "Licenses",
-    "program": "Project Zomboid",
-    "directories_to_remove": [
-      "license"
-    ],
-    "files_to_remove": [
-      "EULA.txt",
-      "terms and conditions.txt"
-    ]
-  },
-  {
-    "path": "{drive}GOG Games\\Project Zomboid\\jre64",
-    "class": "Game",
-    "category": "Documentation",
-    "sub_category": "Licenses",
-    "program": "Project Zomboid",
-    "directories_to_remove": [
-      "legal"
-    ],
-    "files_to_remove": [
-      "DISCLAIMER",
-      "readme.txt",
-      "release",
-      "Welcome.html"
-    ]
-  },
-  {
-    "path": "{drive}Games\\CS 1.6 GoldClient",
-    "class": "Game",
-    "category": "Logs",
-    "program": "Counter-Strike 1.6",
-    "files_to_remove": [
-      "qconsole.log",
-      "debug.log"
-    ]
-  },
-  {
-    "path": "{drive}Games\\CS 1.6 GoldClient\\*.mdmp",
-    "class": "Game",
-    "category": "Crashes",
-    "program": "Counter-Strike 1.6",
-    "remove_files": true
-  },
-  {
-    "path": "{drive}Games\\Counter-Strike 1.6",
-    "class": "Game",
-    "category": "Logs",
-    "program": "Counter-Strike 1.6",
-    "files_to_remove": [
-      "debug.log",
-      "launcher.log",
-      "nitro_api.log",
-      "readme.txt"
-    ]
-  },
-  {
-    "path": "{drive}Games\\Counter-Strike 1.6\\*.url",
-    "class": "Game",
-    "category": "Documentation",
-    "program": "Counter-Strike 1.6",
-    "remove_files": true
   }
 ]
