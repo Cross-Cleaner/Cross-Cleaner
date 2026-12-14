@@ -1470,6 +1470,15 @@
     ]
   },
   {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\voice-data\\krisp\\KMS",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "logs"
+    ]
+  },
+  {
     "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix",
     "class": "Messanger",
     "category": "Cache",
@@ -1482,7 +1491,7 @@
     "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\sunbird",
     "class": "Messanger",
     "category": "Cache",
-    "program": "Discord Phoenix",
+    "program": "Sunbird",
     "directories_to_remove": [
       "cache"
     ]
@@ -2560,6 +2569,16 @@
     "program": "Herdr",
     "directories_to_remove": [
       "THIRD-PARTY-NOTICES"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\herdr-core\\default",
+    "class": "AI",
+    "category": "Logs",
+    "program": "Herdr",
+    "files_to_remove": [
+      "core.log",
+      "holder.log"
     ]
   },
   {
