@@ -461,6 +461,16 @@
     ]
   },
   {
+    "path": "{drive}Program Files\\AutoHotkey",
+    "class": "Developing",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "AutoHotkey",
+    "files_to_remove": [
+      "license.txt"
+    ]
+  },
+  {
     "path": "{drive}Program Files\\ProgramData\\Avast Software\\Icarus",
     "class": "Security",
     "category": "Logs",
@@ -7856,16 +7866,6 @@
     "program": "ССleaner",
     "directories_to_remove": [
       "LOGS"
-    ]
-  },
-  {
-    "path": "{drive}Program Files\\AutoHotkey",
-    "class": "Developing",
-    "category": "Documentation",
-    "sub_category": "Licenses",
-    "program": "AutoHotkey",
-    "files_to_remove": [
-      "license.txt"
     ]
   }
 ]
