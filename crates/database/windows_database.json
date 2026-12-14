@@ -7867,5 +7867,35 @@
     "directories_to_remove": [
       "LOGS"
     ]
+  },
+  {
+    "path": "{drive}GOG Games\\Project Zomboid",
+    "class": "Game",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Project Zomboid",
+    "directories_to_remove": [
+      "license"
+    ],
+    "files_to_remove": [
+      "EULA.txt",
+      "terms and conditions.txt"
+    ]
+  },
+  {
+    "path": "{drive}GOG Games\\Project Zomboid\\jre64",
+    "class": "Game",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Project Zomboid",
+    "directories_to_remove": [
+      "legal"
+    ],
+    "files_to_remove": [
+      "DISCLAIMER",
+      "readme.txt",
+      "release",
+      "Welcome.html"
+    ]
   }
 ]
