@@ -7897,5 +7897,41 @@
       "release",
       "Welcome.html"
     ]
+  },
+  {
+    "path": "{drive}Games\\CS 1.6 GoldClient",
+    "class": "Game",
+    "category": "Logs",
+    "program": "Counter-Strike 1.6",
+    "files_to_remove": [
+      "qconsole.log",
+      "debug.log"
+    ]
+  },
+  {
+    "path": "{drive}Games\\CS 1.6 GoldClient\\*.mdmp",
+    "class": "Game",
+    "category": "Crashes",
+    "program": "Counter-Strike 1.6",
+    "remove_files": true
+  },
+  {
+    "path": "{drive}Games\\Counter-Strike 1.6",
+    "class": "Game",
+    "category": "Logs",
+    "program": "Counter-Strike 1.6",
+    "files_to_remove": [
+      "debug.log",
+      "launcher.log",
+      "nitro_api.log",
+      "readme.txt"
+    ]
+  },
+  {
+    "path": "{drive}Games\\Counter-Strike 1.6\\*.url",
+    "class": "Game",
+    "category": "Documentation",
+    "program": "Counter-Strike 1.6",
+    "remove_files": true
   }
 ]
