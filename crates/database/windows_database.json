@@ -5038,6 +5038,24 @@
     ]
   },
   {
+    "path": "{drive}Users\\*\\AppData\\Local\\Programs\\ArtCraft\\PhotoCraft\\OFL-*.txt",
+    "class": "Image",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "PhotoCraft",
+    "remove_files": true
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\Programs\\ArtCraft\\PhotoCraft",
+    "class": "Image",
+    "category": "Documentation",
+    "program": "PhotoCraft",
+    "files_to_remove": [
+      "ATTRIBUTION.md",
+      "NOTICE"
+    ]
+  },
+  {
     "path": "{drive}Users\\*\\.pi\\agent",
     "class": "AI",
     "category": "LastActivity",
@@ -6590,6 +6608,30 @@
     "directories_to_remove": [
       "Logs",
       "logs"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\Programs\\ArtCraft\\VectorCraft\\OFL-*.txt",
+    "class": "Image",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "VectorCraft",
+    "remove_files": true
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\Programs\\ArtCraft\\VectorCraft",
+    "class": "Image",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "VectorCraft",
+    "directories_to_remove": [
+      "licenses"
+    ],
+    "files_to_remove": [
+      "LICENSE-APACHE",
+      "LICENSE-MIT",
+      "ASSETS.md",
+      "NOTICE"
     ]
   },
   {
