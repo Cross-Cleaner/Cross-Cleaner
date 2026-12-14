@@ -1985,11 +1985,20 @@
   {
     "path": "{drive}Users\\*\\AppData\\Local\\fluxer_desktop_canary",
     "class": "Messanger",
-    "category": "Documentation",
-    "sub_category": "Licenses",
+    "category": "Logs",
     "program": "Fluxer",
     "files_to_remove": [
       "velopack.log"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\velopack",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Fluxer",
+    "files_to_remove": [
+      "velopack.log",
+      "velopack_fluxer_desktop.log"
     ]
   },
   {
