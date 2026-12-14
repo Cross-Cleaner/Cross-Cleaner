@@ -1488,6 +1488,28 @@
     ]
   },
   {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\app",
+    "class": "Messanger",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Discord Phoenix",
+    "files_to_remove": [
+      "ThirdPartyNotices.html"
+    ]
+  },
+  {
+    "path": "{drive}Users\\*\\AppData\\Local\\DiscordPhoenix\\store\\*",
+    "class": "Messanger",
+    "category": "Cache",
+    "program": "Discord Phoenix",
+    "files_to_remove": [
+      "cache.sqlite",
+      "cache.sqlite-wal",
+      "cache.sqlite-shm",
+      "cache.sqlite-clean"
+    ]
+  },
+  {
     "path": "{drive}Program Files\\DNSCrypt",
     "class": "Security",
     "category": "Documentation",
