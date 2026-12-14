@@ -46,7 +46,7 @@ jobs:
       - name: Release GUI to winget
         uses: vedantmgoyal9/winget-releaser@v2
         with:
-          identifier: WinBooster.Cross_Cleaner_GUI
+          identifier: Cross_Cleaner.Cross_Cleaner_GUI
           version: ${{ env.APP_VERSION }}
           release-tag: v${{ env.APP_VERSION }}
           release-notes-url: https://github.com/${{ github.repository }}/releases/tag/v${{ env.APP_VERSION }}
@@ -66,7 +66,7 @@ jobs:
       - name: Release TUI to winget
         uses: vedantmgoyal9/winget-releaser@v2
         with:
-          identifier: WinBooster.Cross_Cleaner_TUI
+          identifier: Cross_Cleaner.Cross_Cleaner_TUI
           version: ${{ env.APP_VERSION }}
           release-tag: v${{ env.APP_VERSION }}
           release-notes-url: https://github.com/${{ github.repository }}/releases/tag/v${{ env.APP_VERSION }}
