@@ -474,6 +474,36 @@
     "remove_files": true
   },
   {
+    "path": "/home/*/.local/share/discord-phoenix/store/*",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Discord Phoenix",
+    "files_to_remove": [
+      "cache.sqlite",
+      "cache.sqlite-clean",
+      "cache.sqlite-shm",
+      "cache.sqlite-wal"
+    ]
+  },
+  {
+    "path": "/home/*/.local/share/discord-phoenix/",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "voice-logs"
+    ]
+  },
+  {
+    "path": "/home/*/.local/share/discord-phoenix/",
+    "class": "Messanger",
+    "category": "Crashes",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "crashes"
+    ]
+  },
+  {
     "path": "/home/neki/.config/effectcraft",
     "class": "Graphics",
     "category": "Logs",
