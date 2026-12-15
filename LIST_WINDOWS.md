@@ -1,9 +1,9 @@
-# Windows Clearing Programs Catalog v2.0.4.7.1
+# Windows Clearing Programs Catalog v2.0.4.8
 **Total categories in database:** 12
 
-**Total programs in database:** 294
+**Total programs in database:** 299
 
-**Total pathes in database:** 628
+**Total pathes in database:** 647
 
 ## AI
 
@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | 1 | [Cherry Studio](https://github.com/cherryhq/cherry-studio) | Logs |
 | 2 | [Copilot](https://copilot.microsoft.com) | Logs |
-| 3 | [Herdr](https://herdr.dev) | Documentation |
+| 3 | [Herdr](https://herdr.dev) | Documentation, Logs |
 | 4 | [Kilo Code](https://kilo.ai) | Logs |
 | 5 | [LM Studio](https://lmstudio.ai/download) | LastActivity, Logs |
 | 6 | [Microsoft Lobe](https://github.com/orgs/lobe) | Logs |
@@ -36,7 +36,8 @@
 | --- | --- | --- |
 | 1 | [7-Zip](https://www.7-zip.org/download.html) | Documentation |
 | 2 | [Magic TXD](https://github.com/FrannDzs/Magic.TXD) | Documentation |
-| 3 | [WinRaR](https://www.win-rar.com/predownload.html) | Documentation |
+| 3 | PeaZip | Documentation |
+| 4 | [WinRaR](https://www.win-rar.com/predownload.html) | Documentation |
 
 
 ## Audio
@@ -122,36 +123,37 @@
 | № | Program | Categories |
 | --- | --- | --- |
 | 1 | [Anaconda](https://www.anaconda.com/download) | Documentation, Logs |
-| 2 | [BoxedAppPacker](https://www.boxedapp.com/boxedapppacker/download.html) | Documentation |
-| 3 | [Bun](https://bun.com) | Cache |
-| 4 | [CMake](https://cmake.org) | Documentation |
-| 5 | [Cargo](https://github.com/rust-lang/cargo) | Cache |
-| 6 | [Docker](https://www.docker.com/products/docker-desktop) | Logs |
-| 7 | [DotNet](https://dotnet.microsoft.com/en-us/download) | Logs |
-| 8 | [Enigma Virtual Box](https://enigmaprotector.com/en/downloads.html) | Documentation |
-| 9 | [FreeCAD](https://www.freecad.org) | Documentation, Logs |
-| 10 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Logs |
-| 11 | [Go Language](https://go.dev/doc/install) | Documentation |
-| 12 | [Gradle](https://gradle.org) | Cache |
-| 13 | [IDA Pro](https://hex-rays.com/ida-pro) | Cache |
-| 14 | [Inno Setup 6](https://jrsoftware.org/isdl.php#stable) | Documentation |
-| 15 | [Inno Setup 7](https://jrsoftware.org/isdl.php#stable) | Documentation |
-| 16 | [Insomnia](https://insomnia.rest) | Cache, Logs |
-| 17 | [Java](https://www.java.com/download) | Documentation |
-| 18 | [Kache](https://github.com/kunobi-ninja/kache) | Logs |
-| 19 | [Kiri](https://github.com/libracoder/kiri) | Documentation, Logs |
-| 20 | [MCCreator](https://mcreator.net/download) | Logs |
-| 21 | [Maven](https://maven.apache.org/download.cgi) | Documentation |
-| 22 | [MinGW](https://www.mingw-w64.org/downloads) | Documentation |
-| 23 | [Node JS](https://nodejs.org/en/download) | Cache, Documentation, Logs |
-| 24 | [Postman](https://www.postman.com/downloads) | Logs |
-| 25 | [Python](https://www.python.org/downloads) | Documentation |
-| 26 | [Recaf](https://github.com/Col-E/Recaf) | Logs |
-| 27 | [Rust Language](https://www.rust-lang.org/tools/install) | Documentation |
-| 28 | [RustRover](https://www.jetbrains.com/rust) | Documentation |
-| 29 | [Unity Hub](https://unity.com/download) | Documentation |
-| 30 | [Windows Kits](https://developer.microsoft.com/windows/downloads/windows-sdk) | Documentation |
-| 31 | [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Logs |
+| 2 | AutoHotkey | Documentation |
+| 3 | [BoxedAppPacker](https://www.boxedapp.com/boxedapppacker/download.html) | Documentation |
+| 4 | [Bun](https://bun.com) | Cache |
+| 5 | [CMake](https://cmake.org) | Documentation |
+| 6 | [Cargo](https://github.com/rust-lang/cargo) | Cache |
+| 7 | [Docker](https://www.docker.com/products/docker-desktop) | Logs |
+| 8 | [DotNet](https://dotnet.microsoft.com/en-us/download) | Logs |
+| 9 | [Enigma Virtual Box](https://enigmaprotector.com/en/downloads.html) | Documentation |
+| 10 | [FreeCAD](https://www.freecad.org) | Documentation, Logs |
+| 11 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Logs |
+| 12 | [Go Language](https://go.dev/doc/install) | Documentation |
+| 13 | [Gradle](https://gradle.org) | Cache |
+| 14 | [IDA Pro](https://hex-rays.com/ida-pro) | Cache |
+| 15 | [Inno Setup 6](https://jrsoftware.org/isdl.php#stable) | Documentation |
+| 16 | [Inno Setup 7](https://jrsoftware.org/isdl.php#stable) | Documentation |
+| 17 | [Insomnia](https://insomnia.rest) | Cache, Logs |
+| 18 | [Java](https://www.java.com/download) | Documentation |
+| 19 | [Kache](https://github.com/kunobi-ninja/kache) | Logs |
+| 20 | [Kiri](https://github.com/libracoder/kiri) | Documentation, Logs |
+| 21 | [MCCreator](https://mcreator.net/download) | Logs |
+| 22 | [Maven](https://maven.apache.org/download.cgi) | Documentation |
+| 23 | [MinGW](https://www.mingw-w64.org/downloads) | Documentation |
+| 24 | [Node JS](https://nodejs.org/en/download) | Cache, Documentation, Logs |
+| 25 | [Postman](https://www.postman.com/downloads) | Logs |
+| 26 | [Python](https://www.python.org/downloads) | Documentation |
+| 27 | [Recaf](https://github.com/Col-E/Recaf) | Logs |
+| 28 | [Rust Language](https://www.rust-lang.org/tools/install) | Documentation |
+| 29 | [RustRover](https://www.jetbrains.com/rust) | Documentation |
+| 30 | [Unity Hub](https://unity.com/download) | Documentation |
+| 31 | [Windows Kits](https://developer.microsoft.com/windows/downloads/windows-sdk) | Documentation |
+| 32 | [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Logs |
 
 
 ## Disk Analyzer
@@ -225,31 +227,33 @@
 | 3 | [Arizona Games Launcher](https://arizona-rp.com/#how-to-play) | Crashes, Images, Logs |
 | 4 | [Borderlands 2](https://store.steampowered.com/app/49520/Borderlands_2) | Game, Logs |
 | 5 | [Cossacks 3](https://store.steampowered.com/app/333420/Cossacks_3) | Game |
-| 6 | [Counter-Strike Global Offensive](https://store.steampowered.com/app/730/CounterStrike_2) | Game |
-| 7 | [DDNet](https://github.com/ddnet/ddnet) | Downloads, Game |
-| 8 | [Dota 2](https://www.dota2.com/home) | Game |
-| 9 | [Dungeon Keeper 2](https://store.steampowered.com/app/2616460/Dungeon_Keeper_2) | Documentation, Logs |
-| 10 | [Electronic Arts Desktop](https://www.ea.com/ea-app) | Logs |
-| 11 | [Epic Games Launcher](https://store.epicgames.com/en-US/download) | Logs |
-| 12 | [GTA San Andreas](https://www.rockstargames.com/games/sanandreas) | Images, Logs |
-| 13 | [Genshin Impact](https://genshin.hoyoverse.com) | Crashes, Documentation, Logs |
-| 14 | [Lords Mobile](https://lordsmobile.igg.com/pc) | Logs |
-| 15 | [Luanti](https://github.com/luanti-org/luanti) | Cache, Documentation, Logs |
-| 16 | [Melissia Games Launcher](https://melissia.games) | Documentation, Logs |
-| 17 | [Osu](https://osu.ppy.sh/home/download) | Cache, Images, Logs |
-| 18 | [Roblox](https://www.roblox.com/download) | Logs |
-| 19 | Rockstar Games | Crashes |
-| 20 | [Rust](https://store.steampowered.com/app/252490/Rust) | Game |
-| 21 | [Schedule I](https://store.steampowered.com/app/3164500/Schedule_I) | Game, Logs |
-| 22 | [Sephiria](https://store.steampowered.com/app/2436940/Sephiria) | Logs |
-| 23 | [Steam](https://store.steampowered.com/about) | Accounts, Documentation, Logs |
-| 24 | [Terraria](https://terraria.org) | Game |
-| 25 | [The Powder Toy](https://powdertoy.co.uk) | Game |
-| 26 | [Ultrakill](https://store.steampowered.com/app/1229490/ULTRAKILL) | Logs |
-| 27 | [Unturned](https://store.steampowered.com/app/304930/Unturned) | Game |
-| 28 | [VK GameCenter](https://vkplay.ru/about/?from=gamecenter) | Logs |
-| 29 | [Void Train](https://store.steampowered.com/app/1159690/Voidtrain) | Game, Logs |
-| 30 | [Widelands](https://github.com/widelands/widelands) | Documentation |
+| 6 | Counter-Strike 1.6 | Crashes, Documentation, Logs |
+| 7 | [Counter-Strike Global Offensive](https://store.steampowered.com/app/730/CounterStrike_2) | Game |
+| 8 | [DDNet](https://github.com/ddnet/ddnet) | Downloads, Game |
+| 9 | [Dota 2](https://www.dota2.com/home) | Game |
+| 10 | [Dungeon Keeper 2](https://store.steampowered.com/app/2616460/Dungeon_Keeper_2) | Documentation, Logs |
+| 11 | [Electronic Arts Desktop](https://www.ea.com/ea-app) | Logs |
+| 12 | [Epic Games Launcher](https://store.epicgames.com/en-US/download) | Logs |
+| 13 | [GTA San Andreas](https://www.rockstargames.com/games/sanandreas) | Images, Logs |
+| 14 | [Genshin Impact](https://genshin.hoyoverse.com) | Crashes, Documentation, Logs |
+| 15 | [Lords Mobile](https://lordsmobile.igg.com/pc) | Logs |
+| 16 | [Luanti](https://github.com/luanti-org/luanti) | Cache, Documentation, Logs |
+| 17 | [Melissia Games Launcher](https://melissia.games) | Documentation, Logs |
+| 18 | [Osu](https://osu.ppy.sh/home/download) | Cache, Images, Logs |
+| 19 | Project Zomboid | Documentation |
+| 20 | [Roblox](https://www.roblox.com/download) | Logs |
+| 21 | Rockstar Games | Crashes |
+| 22 | [Rust](https://store.steampowered.com/app/252490/Rust) | Game |
+| 23 | [Schedule I](https://store.steampowered.com/app/3164500/Schedule_I) | Game, Logs |
+| 24 | [Sephiria](https://store.steampowered.com/app/2436940/Sephiria) | Logs |
+| 25 | [Steam](https://store.steampowered.com/about) | Accounts, Documentation, Logs |
+| 26 | [Terraria](https://terraria.org) | Game |
+| 27 | [The Powder Toy](https://powdertoy.co.uk) | Game |
+| 28 | [Ultrakill](https://store.steampowered.com/app/1229490/ULTRAKILL) | Logs |
+| 29 | [Unturned](https://store.steampowered.com/app/304930/Unturned) | Game |
+| 30 | [VK GameCenter](https://vkplay.ru/about/?from=gamecenter) | Logs |
+| 31 | [Void Train](https://store.steampowered.com/app/1159690/Voidtrain) | Game, Logs |
+| 32 | [Widelands](https://github.com/widelands/widelands) | Documentation |
 
 
 ## Git
@@ -266,7 +270,7 @@
 
 | № | Program | Categories |
 | --- | --- | --- |
-| 1 | [VectorCraft](https://github.com/storytold/vectorcraft) | Logs |
+| 1 | [VectorCraft](https://github.com/storytold/vectorcraft) | Documentation, Logs |
 
 
 ## ISO
@@ -286,7 +290,7 @@
 | 4 | [InkSpace](https://inkscape.org) | Documentation, Logs |
 | 5 | [Magpie](https://github.com/Blinue/Magpie) | Cache, Logs |
 | 6 | [Paint.NET](https://paint.net) | Documentation |
-| 7 | [PhotoCraft](https://github.com/storytold/photocraft) | Logs |
+| 7 | [PhotoCraft](https://github.com/storytold/photocraft) | Documentation, Logs |
 | 8 | [ShareX](https://getsharex.com/downloads) | Backups, Images, Logs |
 | 9 | [Tonfotos Telegram Connector](https://tonfotos.com) | Images |
 
@@ -296,9 +300,9 @@
 | № | Program | Categories |
 | --- | --- | --- |
 | 1 | [Discord](https://discord.com) | Cache, Crashes, Logs |
-| 2 | Discord Phoenix | Cache, Logs |
+| 2 | Discord Phoenix | Cache, Documentation, Logs |
 | 3 | [Element](https://element.io) | Documentation, Logs |
-| 4 | [Fluxer](http://fluxer.app) | Documentation |
+| 4 | [Fluxer](http://fluxer.app) | Documentation, Logs |
 | 5 | [Guilded](https://www.guilded.gg) | Logs |
 | 6 | [Jitsi](https://desktop.jitsi.org) | Documentation |
 | 7 | [Litecord](https://github.com/Ak4ai/Litecord) | Cache, Logs |
@@ -306,10 +310,11 @@
 | 9 | [Quill](https://github.com/shinycake/quill) | Cache, Documentation, Logs |
 | 10 | [Serein](https://github.com/ViceVerse-cz/Serein) | Documentation |
 | 11 | [Signal](https://signal.org) | Cache, Logs |
-| 12 | [Telegram](https://desktop.telegram.org) | Accounts, Cache, Logs |
-| 13 | [Thunderbird](https://www.thunderbird.net) | Crashes |
-| 14 | [Vesktop](https://vesktop.dev) | Documentation |
-| 15 | [qTox](https://qtox.github.io) | Logs |
+| 12 | Sunbird | Cache |
+| 13 | [Telegram](https://desktop.telegram.org) | Accounts, Cache, Logs |
+| 14 | [Thunderbird](https://www.thunderbird.net) | Crashes |
+| 15 | [Vesktop](https://vesktop.dev) | Documentation |
+| 16 | [qTox](https://qtox.github.io) | Logs |
 
 
 ## Minecraft Launcher

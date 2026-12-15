@@ -1,9 +1,9 @@
-# Linux Clearing Programs Catalog v2.0.4.7.1
+# Linux Clearing Programs Catalog v2.0.4.8
 **Total categories in database:** 12
 
-**Total programs in database:** 97
+**Total programs in database:** 98
 
-**Total pathes in database:** 189
+**Total pathes in database:** 193
 
 ## AI
 
@@ -134,8 +134,9 @@
 | № | Program | Categories |
 | --- | --- | --- |
 | 1 | [Discord](https://discord.com) | Cache, Logs |
-| 2 | [Telegram](https://desktop.telegram.org) | Accounts, Logs |
-| 3 | [Vesktop](https://vesktop.dev) | Documentation |
+| 2 | Discord Phoenix | Crashes, Documentation, Logs |
+| 3 | [Telegram](https://desktop.telegram.org) | Accounts, Logs |
+| 4 | [Vesktop](https://vesktop.dev) | Documentation |
 
 
 ## Minecraft Launcher
