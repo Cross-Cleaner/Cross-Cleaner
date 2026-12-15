@@ -501,7 +501,7 @@
     "category": "Logs",
     "program": "Discord Phoenix",
     "directories_to_remove": [
-      "logs "
+      "logs"
     ]
   },
   {
