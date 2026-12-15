@@ -5115,6 +5115,37 @@
     "remove_files": true
   },
   {
+    "path": "{drive}Program Files\\PeaZip",
+    "class": "Archive",
+    "category": "Documentation",
+    "program": "PeaZip",
+    "files_to_remove": [
+      "peazip.url"
+    ]
+  },
+  {
+    "path": "{drive}Program Files\\PeaZip\\res\\share",
+    "class": "Archive",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "PeaZip",
+    "directories_to_remove": [
+      "copying"
+    ]
+  },
+  {
+    "path": "{drive}Program Files\\PeaZip\\res\\share",
+    "class": "Archive",
+    "category": "Documentation",
+    "program": "PeaZip",
+    "directories_to_remove": [
+      "readme"
+    ],
+    "files_to_remove": [
+      "peazip_help.pdf"
+    ]
+  },
+  {
     "path": "{drive}Users\\*\\AppData\\Roaming\\Photocraft",
     "class": "Image",
     "category": "Logs",
@@ -7932,37 +7963,6 @@
     "program": "ССleaner",
     "directories_to_remove": [
       "LOGS"
-    ]
-  },
-  {
-    "path": "{drive}Program Files\\PeaZip",
-    "class": "Archive",
-    "category": "Documentation",
-    "program": "PeaZip",
-    "files_to_remove": [
-      "peazip.url"
-    ]
-  },
-  {
-    "path": "{drive}Program Files\\PeaZip\\res\\share",
-    "class": "Archive",
-    "category": "Documentation",
-    "sub_category": "Licenses",
-    "program": "PeaZip",
-    "directories_to_remove": [
-      "copying"
-    ]
-  },
-  {
-    "path": "{drive}Program Files\\PeaZip\\res\\share",
-    "class": "Archive",
-    "category": "Documentation",
-    "program": "PeaZip",
-    "directories_to_remove": [
-      "readme"
-    ],
-    "files_to_remove": [
-      "peazip_help.pdf"
     ]
   }
 ]
