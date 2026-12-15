@@ -482,7 +482,26 @@
       "cache.sqlite",
       "cache.sqlite-clean",
       "cache.sqlite-shm",
-      "cache.sqlite-wal"
+      "cache.sqlite-wal "
+    ]
+  },
+  {
+    "path": "/home/*/.local/opt/discord-phoenix/share",
+    "class": "Messanger",
+    "category": "Documentation",
+    "sub_category": "Licenses",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "doc "
+    ]
+  },
+  {
+    "path": "/home/*/.local/state/discord-phoenix",
+    "class": "Messanger",
+    "category": "Logs",
+    "program": "Discord Phoenix",
+    "directories_to_remove": [
+      "logs "
     ]
   },
   {
